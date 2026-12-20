@@ -85,6 +85,10 @@ protected $fillable =
             <td>Melipayamak</td>
             <td><a href="https://www.melipayamak.com">https://www.melipayamak.com</a></td>
         </tr>
+        <tr>
+            <td>Faraz SMS</td>
+            <td><a href="https://farazsms.com">https://farazsms.com</a></td>
+        </tr>
     </tbody>
 </table>
 

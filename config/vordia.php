@@ -10,7 +10,7 @@ return [
         | This option controls the default SMS driver that is used to send
         | messages to mobile phones.
         |
-        | Supported: "Smsir", "Ghasedakme", "Melipayamak"
+        | Supported: "Smsir", "Ghasedakme", "Melipayamak", "Farazsms"
         |
         */
 
@@ -47,6 +47,15 @@ return [
                     'username' => env('MELIPAYAMAK_USERNAME'),
                     'password' => env('MELIPAYAMAK_PASSWORD'),
                     'pattern' => env('MELIPAYAMAK_PATTERN'),
+                ]
+            ],
+            'farazsms' => [
+                'class' => Rayiumir\Vordia\Http\Channels\Drivers\Farazsms\Farazsms::class,
+                'config' => [
+                    'api_key' => env('FARAZSMS_API_KEY'),
+                    'line_number' => env('FARAZSMS_LINE_NUMBER'),
+                    'pattern_code' => env('FARAZSMS_PATTERN_CODE'),
+                    'base_url' => env('FARAZSMS_BASE_URL', 'https://api.iranpayamak.com'),
                 ]
             ],
         ]
