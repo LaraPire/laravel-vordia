@@ -39,6 +39,7 @@
         "illuminate/support": "^9.21|^10.0|^11.0|^12.0"
     },
     "require-dev": {
+        "illuminate/http": "^9.21|^10.0|^11.0|^12.0",
         "phpunit/phpunit": "^9.3|^10.4|^11.0"
     },
     "config": {
@@ -61,7 +62,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Rayiumir\\Vordia\\Tests": "tests/"
+            "Rayiumir\\Vordia\\Tests\\": "tests/"
         }
     },
     "scripts": {
